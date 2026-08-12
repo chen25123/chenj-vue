@@ -1,0 +1,48 @@
+// Color tokens
+$primary-color: #409eff;
+$success-color: #67c23a;
+$warning-color: #e6a23c;
+$danger-color: #f56c6c;
+
+// Text colors
+$text-color-primary: #303133;
+$text-color-secondary: #606266;
+$text-color-placeholder: #a8abb2;
+
+// Borders & backgrounds
+$border-color: #dcdfe6;
+$card-bg: #ffffff;
+$main-bg: #f0f2f5;
+
+// Layout dimensions
+$header-height: 56px;
+$sidebar-width: 220px;
+$sidebar-width-collapsed: 64px;
+
+// Header colors
+$header-bg: #1f2733;
+$header-text-color: #ffffff;
+
+// Sidebar colors
+$sidebar-bg: #1f2733;
+$sidebar-text-color: #a7b1c2;
+$sidebar-hover-bg: rgba(255, 255, 255, 0.06);
+$sidebar-active-bg: rgba(64, 158, 255, 0.2);
+$sidebar-active-text-color: #ffffff;
+$sidebar-submenu-bg: rgba(0, 0, 0, 0.2);
+
+// Spacing scale
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+
+// Radius & shadows
+$radius-sm: 4px;
+$radius-md: 8px;
+$shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.08);
+$shadow-md: 0 4px 16px rgba(0, 0, 0, 0.12);
+
+// Z-index layers
+$z-header: 100;
